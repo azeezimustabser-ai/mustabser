@@ -1,0 +1,6 @@
+# Java/Greenfoot generated files
+*.class
+*.ctxt
+
+# macOS metadata
+.DS_Store
